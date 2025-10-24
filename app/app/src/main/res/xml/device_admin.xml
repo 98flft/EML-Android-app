@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- Device lock/unlock policies -->
+        <limit-password />
+        <watch-login />
+        <reset-password />
+        <force-lock />
+        <wipe-data />
+        <expire-password />
+        <encrypted-storage />
+        <disable-camera />
+        <disable-keyguard-features />
+        
+        <!-- Device management policies -->
+        <set-global-proxy />
+        <set-permitted-accessibility-services />
+        <set-permitted-input-methods />
+        <set-permitted-cross-profile-notification-listeners />
+        <set-user-restrictions />
+        <set-application-restrictions />
+        <set-keep-uninstalled-packages />
+        <set-organization-name />
+        <set-organization-color />
+        <set-account-management-disabled />
+        <set-status-bar-disabled />
+        <set-keyguard-disabled />
+        <set-status-bar-disabled />
+        <set-cross-profile-caller-id-disabled />
+        <set-cross-profile-contacts-search-disabled />
+        <set-master-volume-muted />
+        <set-user-icon />
+        <set-system-update-policy />
+        <set-permitted-cross-profile-notification-listeners />
+        <set-permitted-ime />
+        <set-permitted-accessibility-services />
+        <set-global-http-proxy />
+        <set-required-password-complexity />
+        <set-permitted-input-methods />
+        <set-organization-color />
+        <set-organization-name />
+        <set-account-management-disabled />
+        <set-status-bar-disabled />
+        <set-keyguard-disabled />
+        <set-cross-profile-caller-id-disabled />
+        <set-cross-profile-contacts-search-disabled />
+        <set-master-volume-muted />
+        <set-user-icon />
+        <set-system-update-policy />
+        <set-permitted-cross-profile-notification-listeners />
+        <set-permitted-ime />
+        <set-permitted-accessibility-services />
+        <set-global-http-proxy />
+        <set-required-password-complexity />
+    </uses-policies>
+</device-admin>
+
